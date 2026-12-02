@@ -1,6 +1,6 @@
 [submodule "backend"]
 	path = backend
-	url = https://github.com/osamalzabidi/human-ai-research-backend.git
+	url = https://github.com/osamalzabidi/human-ai-research-backend
 [submodule "frontend"]
 	path = frontend
-	url = https://github.com/osamalzabidi/human-ai-research-frontend.git
+	url = https://github.com/osamalzabidi/human-ai-research-frontend
